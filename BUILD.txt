@@ -1,0 +1,11 @@
+TENNIS GROWTH 2.0
+TG2 MIGRATION 007 HOME EXPERIENCE REFINEMENT
+STATUS: TEST CANDIDATE
+
+PROTECTED BASELINE:
+TG2 MIGRATION 006 ROLE HOME
+
+Scope is deliberately limited to Home experience refinement.
+No underlying journey logic or voice implementation has been changed.
+
+Do not promote 007 until deployed, live-tested and explicitly approved.

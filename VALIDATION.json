@@ -1,0 +1,18 @@
+{
+  "build": "TG2 MIGRATION 007 HOME EXPERIENCE REFINEMENT",
+  "protected_baseline": "TG2 MIGRATION 006 ROLE HOME",
+  "checks": {
+    "javascript_syntax": true,
+    "relative_imports": true,
+    "protected_006_exists": true,
+    "four_start_labels": true,
+    "help_choose_guidance": true,
+    "help_choose_hover_solid": true,
+    "workspace_status_from_state": true,
+    "role_copy_retained": true,
+    "role_images_retained": true,
+    "build_marker_007": true,
+    "secret_scan": true
+  },
+  "live_browser_testing": "NOT YET TESTED"
+}
